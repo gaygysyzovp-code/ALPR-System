@@ -1,0 +1,18 @@
+# Virtual Environment (Iň agyr papka, muňa hökman gerek)
+venv/
+env/
+
+# Python-yň wagtlaýyn faýllary
+__pycache__/
+*.pyc
+
+# Modeller (Eger modelleri GitHub-a däl-de, başga ýere goýjak bolsaňyz)
+*.pt
+*.onnx
+
+# Giriş we çykyş suratlary (Müşderiniň şahsy maglumatlary gitmez ýaly)
+input/
+output/
+*.jpg
+*.png
+*.mp4
